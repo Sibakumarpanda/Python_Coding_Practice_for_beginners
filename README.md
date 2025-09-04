@@ -6,7 +6,7 @@ Happy Learning & Coding 😄
 
 This repository contains Basic Python concepts and Coding with small examples and scripts which will help in Verification engineer 
 
-## Running the Code
+## Platform for Running the Code
 
 -To run the Python code examples in this repository, you can use **EDA Playground**, an online simulation platform. Follow these steps to get started.
 
@@ -23,6 +23,12 @@ This repository contains Basic Python concepts and Coding with small examples an
    After the configuration, simply click on the **Run** button to start the simulation.
 
 The code will execute on the platform, and you can view the simulation results in the output section.
+
+## The Platform which i am using here 
+
+-To run the Python code examples for practice and better understanding , here we are using basically **Anaconda with Jupyter Notebook** .
+
+-It will visualize in a very simple way . Note that all Jupyter Notebook files are in .ipynb format . 
 
 ## Content of this Repository
 
